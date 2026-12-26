@@ -7,17 +7,15 @@
 
 <img width="100%" src="./assets/hero.svg?v=2" alt="Rishi Chowdary — Software Engineer" />
 
-<br/><br/>
+<br/>
 
-<a href="https://rishi-chowdary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-rishi--chowdary.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA&labelColor=09090B" alt="Portfolio" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/immortal4728/"><img src="https://img.shields.io/badge/LinkedIn-immortal4728-18181B?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=09090B" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:rishichowdary2099@gmail.com"><img src="https://img.shields.io/badge/Email-rishichowdary2099%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=818CF8&labelColor=09090B" alt="Email" /></a>&nbsp;
-<a href="https://leetcode.com/u/immortal4728/"><img src="https://img.shields.io/badge/LeetCode-immortal4728-18181B?style=flat-square&logo=leetcode&logoColor=F59E0B&labelColor=09090B" alt="LeetCode" /></a>&nbsp;
+<a href="https://rishi-chowdary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA&labelColor=09090B" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/immortal4728/"><img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=09090B" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:rishichowdary2099@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-18181B?style=flat-square&logo=gmail&logoColor=818CF8&labelColor=09090B" alt="Email" /></a>&nbsp;
+<a href="https://leetcode.com/u/immortal4728/"><img src="https://img.shields.io/badge/LeetCode-Profile-18181B?style=flat-square&logo=leetcode&logoColor=F59E0B&labelColor=09090B" alt="LeetCode" /></a>&nbsp;
 <img src="https://komarev.com/ghpvc/?username=immortal4728&style=flat-square&color=4F46E5&labelColor=09090B&label=Views" alt="Profile Views" />
 
 </div>
-
-<br/>
 
 ## About
 
@@ -33,14 +31,14 @@ I'm a **B.Tech Computer Science &amp; Engineering** student at **Sai Tirumala NV
 
 <table width="100%">
 <tr>
-<td align="center" width="50%">
+<td align="center" width="440">
 
 ### Languages
 <p><img src="https://skillicons.dev/icons?i=java,ts,js,python&theme=dark" alt="Java, TypeScript, JavaScript, Python" /></p>
 <sub>Java 21 · TypeScript · JavaScript · Python</sub>
 
 </td>
-<td align="center" width="50%">
+<td align="center" width="440">
 
 ### Frontend
 <p><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind" /></p>
@@ -49,14 +47,14 @@ I'm a **B.Tech Computer Science &amp; Engineering** student at **Sai Tirumala NV
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="440">
 
 ### Backend &amp; Databases
 <p><img src="https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql,redis&theme=dark" alt="Spring Boot, Node.js, PostgreSQL, MySQL, Redis" /></p>
 <sub>Spring Boot · Node.js · PostgreSQL · MySQL · Redis · gRPC</sub>
 
 </td>
-<td align="center" width="50%">
+<td align="center" width="440">
 
 ### Cloud, DevOps &amp; Tooling
 <p><img src="https://skillicons.dev/icons?i=git,github,linux,docker,postman&theme=dark" alt="Git, GitHub, Linux, Docker, Postman" /></p>
