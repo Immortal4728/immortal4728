@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="60%" stop-color="#0D0F16"/>
+      <stop offset="100%" stop-color="#11131F"/>
+    </linearGradient>
+
+    <radialGradient id="glowIndigo" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowSky" cx="18%" cy="95%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF" fill-opacity="0.08"/>
+    </pattern>
+
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1000" height="248" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .name {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 50px;
+      letter-spacing: -1.2px;
+      fill: #FAFAFA;
+    }
+    .subtitle {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      letter-spacing: -0.2px;
+      fill: #A1A1AA;
+    }
+    .meta {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 500;
+      font-size: 12.5px;
+      fill: #71717A;
+    }
+    .pill-text {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 600;
+      font-size: 11.5px;
+      letter-spacing: 0.2px;
+      fill: #C7D2FE;
+    }
+    .code-tag {
+      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
+      font-size: 11.5px;
+      fill: #94A3B8;
+    }
+    .dot-pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .line-scan { animation: scan 5.5s ease-in-out infinite; }
+    .node-pulse { animation: nodeGlow 3.6s ease-in-out infinite; }
+    .node-pulse-2 { animation: nodeGlow 3.6s ease-in-out infinite 1.2s; }
+    .node-pulse-3 { animation: nodeGlow 3.6s ease-in-out infinite 2.4s; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes scan {
+      0% { transform: translateX(-260px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(1000px); opacity: 0; }
+    }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <!-- Background -->
+    <rect width="1000" height="248" fill="url(#bg)"/>
+    <rect width="1000" height="248" fill="url(#dots)"/>
+    <rect width="1000" height="248" fill="url(#glowIndigo)"/>
+    <rect width="1000" height="248" fill="url(#glowSky)"/>
+
+    <!-- Subtle top highlight line -->
+    <rect x="0" y="0" width="1000" height="1.5" fill="url(#topHairline)"/>
+
+    <!-- Left Content -->
+    <g transform="translate(52, 0)">
+      <!-- Availability pill -->
+      <rect x="0" y="42" width="186" height="26" rx="13" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+      <circle class="dot-pulse" cx="15" cy="55" r="3.5" fill="#22C55E"/>
+      <text x="27" y="59" class="pill-text">Open to opportunities</text>
+
+      <!-- Main Wordmark -->
+      <text x="0" y="128" class="name">Rishi Chowdary</text>
+
+      <!-- Role subtitle -->
+      <text x="0" y="160" class="subtitle">Software Engineer · Java Backend &amp; Full Stack Developer</text>
+
+      <!-- Clean metadata row -->
+      <text x="0" y="196" class="meta">Andhra Pradesh, India   ·   B.Tech CSE   ·   Building distributed systems &amp; modern web apps</text>
+    </g>
+
+    <!-- Bottom animated hairline shimmer -->
+    <rect x="0" y="246" width="1000" height="2" fill="#18181B"/>
+    <rect class="line-scan" x="0" y="246" width="260" height="2" fill="url(#shimmer)"/>
+
+    <!-- Hairline border -->
+    <rect x="0.5" y="0.5" width="999" height="247" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
+  </g>
+</svg>
+
