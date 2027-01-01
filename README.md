@@ -1,45 +1,50 @@
 <!-- =========================================================
      RISHI CHOWDARY (@Immortal4728) | SDE-1 JAVA DEVELOPER
-     Edition 003 — Lost in Thought (Fine-Art Monochrome Editorial)
+     100% Unified Swiss Industrial Spec Book (OFF-GRID Edition)
      ========================================================= -->
 
 <div align="center">
 
-<!-- HERO EDITORIAL PLATE -->
-<img width="100%" src="./assets/hero.svg?v=4" alt="Rishi Chowdary — SDE-1 Java Developer" />
+<!-- HERO SPEC PLATE -->
+<img width="100%" src="./assets/hero.svg?v=4" alt="Rishi Chowdary (@Immortal4728) — SDE-1 Java Developer" />
 
 <br/>
 
-<!-- MONOCHROME ACTION LINKS -->
-<a href="https://rishi-chowdary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=flat-square&logo=vercel&logoColor=F2F1EC&labelColor=E6E4DC" alt="Portfolio" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/immortal4728/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D0D0D?style=flat-square&logo=linkedin&logoColor=F2F1EC&labelColor=E6E4DC" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:rishichowdary2099@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D0D0D?style=flat-square&logo=gmail&logoColor=F2F1EC&labelColor=E6E4DC" alt="Email" /></a>&nbsp;
-<a href="https://leetcode.com/u/immortal4728/"><img src="https://img.shields.io/badge/LeetCode-Profile-0D0D0D?style=flat-square&logo=leetcode&logoColor=F2F1EC&labelColor=E6E4DC" alt="LeetCode" /></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=immortal4728&style=flat-square&color=0D0D0D&labelColor=E6E4DC&label=Views" alt="Views" />
+<!-- ACTION BADGES -->
+<a href="https://rishi-chowdary.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FF4D1A?style=flat-square&logo=vercel&logoColor=white&labelColor=0A0A0A" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/immortal4728/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A0A0A?style=flat-square&logo=linkedin&logoColor=FF4D1A&labelColor=E4E5E7" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:rishichowdary2099@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0A0A0A?style=flat-square&logo=gmail&logoColor=FF4D1A&labelColor=E4E5E7" alt="Email" /></a>&nbsp;
+<a href="https://leetcode.com/u/immortal4728/"><img src="https://img.shields.io/badge/LEETCODE-PROFILE-FF4D1A?style=flat-square&logo=leetcode&logoColor=white&labelColor=0A0A0A" alt="LeetCode" /></a>&nbsp;
+<img src="https://komarev.com/ghpvc/?username=immortal4728&style=flat-square&color=FF4D1A&labelColor=0A0A0A&label=VIEWS" alt="Views" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- 01 / PROFILE DETAILS & TECHNICAL STACK -->
-<img width="100%" src="./assets/about-stack.svg?v=4" alt="Profile Details & Technical Stack" />
+<!-- SPEC 00: FULL PROFILE DETAILS -->
+<img width="100%" src="./assets/about-plate.svg" alt="Profile Details — Rishi Chowdary" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- 02 / FEATURED MONOGRAPHS (01–03 with inline bottom-right links) -->
-<img width="100%" src="./assets/projects-1.svg?v=2" alt="Featured Systems — AtlasKV, HUSH, Project Immortal" />
+<!-- SPEC 01: FULL TECHNICAL STACK MATRIX -->
+<img width="100%" src="./assets/stack-matrix.svg?v=5" alt="Full Technical Stack Matrix" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- 03 / ADDITIONAL WORKS (04–06 with inline links) -->
-<img width="100%" src="./assets/projects-2.svg?v=3" alt="Additional Works — Anime On, JNTUK Library, Rishi Portfolio" />
+<!-- SPEC 02: FEATURED SYSTEMS (01–03 FULL DOSSIERS) -->
+<img width="100%" src="./assets/projects-detail-1.svg?v=3" alt="Featured Systems — AtlasKV, HUSH, Project Immortal" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- 04 / EXPERIENCE & CREDENTIALS -->
-<img width="100%" src="./assets/experience.svg" alt="Experience — Ripan Technologies & VaultofCodes.in" />
+<!-- SPEC 03: ADDITIONAL DEPLOYMENTS (04–06 FULL CARDS) -->
+<img width="100%" src="./assets/projects-detail-2.svg?v=2" alt="Additional Deployments — Anime On, JNTUK Library, Rishi Portfolio" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- CLOSING PLATE WITH VECTOR SIGNATURE -->
-<img width="100%" src="./assets/footer.svg?v=3" alt="I'm not chasing perfection — I'm training for mastery." />
+<!-- SPEC 04: EXPERIENCE & CREDENTIALS -->
+<img width="100%" src="./assets/experience-plate.svg" alt="Experience & Verified Internships" />
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+<!-- CLOSING SPEC PLATE WITH ICONIC ENDING LINE -->
+<img width="100%" src="./assets/footer.svg?v=7" alt="I'm not chasing perfection — I'm training for mastery." />
 
 </div>

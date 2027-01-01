@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="1000" height="228">
+  <defs>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="228" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #FF4D1A; }
+    .hdr { font-family: "Segoe UI", Arial, sans-serif; font-size: 24px; font-weight: 900; letter-spacing: -0.6px; fill: #0A0A0A; }
+    .role { font-family: "Segoe UI", Arial, sans-serif; font-size: 15.5px; font-weight: 900; fill: #0A0A0A; }
+    .date { font-family: "Courier New", Consolas, monospace; font-size: 10px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.8px; }
+    .spec { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.4px; fill: #18181B; }
+    .cred { font-family: "Courier New", Consolas, monospace; font-size: 9.8px; font-weight: 700; fill: #FF4D1A; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="228" fill="#FFFFFF"/>
+
+    <text x="28" y="34" class="sec">SPEC // 04</text>
+    <text x="972" y="34" class="sec" text-anchor="end">VERIFIED CREDENTIALS</text>
+    <text x="28" y="62" class="hdr">EXPERIENCE &amp; INTERNSHIPS</text>
+    <line x1="28" y1="76" x2="972" y2="76" stroke="#0A0A0A" stroke-width="1.5"/>
+
+    <!-- Ripan Technologies -->
+    <g transform="translate(28, 92)">
+      <rect width="464" height="114" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="5" height="114" fill="#FF4D1A"/>
+      <rect x="318" y="12" width="132" height="18" fill="#0A0A0A"/>
+      <text x="384" y="24" class="date" text-anchor="middle">APR – MAY 2025</text>
+
+      <text x="18" y="30" class="role">Ripan Technologies</text>
+      <text x="18" y="48" class="spec" font-weight="700">Full Stack Web Development Intern</text>
+      <text x="18" y="70" class="spec">• Built full-stack features with React, JS &amp; REST APIs.</text>
+      <text x="18" y="86" class="spec">• Collaborated via structured team code reviews.</text>
+      <text x="18" y="104" class="cred">ID: RW2504S068  ·  AICTE &amp; MSME VERIFIED</text>
+    </g>
+
+    <!-- VaultofCodes -->
+    <g transform="translate(508, 92)">
+      <rect width="464" height="114" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="5" height="114" fill="#0A0A0A"/>
+      <rect x="318" y="12" width="132" height="18" fill="#FF4D1A"/>
+      <text x="384" y="24" class="date" text-anchor="middle">MAY – JUN 2025</text>
+
+      <text x="18" y="30" class="role">VaultofCodes.in</text>
+      <text x="18" y="48" class="spec" font-weight="700">Java Programming Intern</text>
+      <text x="18" y="70" class="spec">• Engineered modular Java apps with OOP &amp; DSA.</text>
+      <text x="18" y="86" class="spec">• Delivered tested modules on strict schedules.</text>
+      <text x="18" y="104" class="cred">AICTE CORP: CORPORATE6511252d7c3271695622445</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="226.5" rx="10" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
+  </g>
+</svg>
+
