@@ -1,19 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 22" width="1000" height="22">
-  <style>
-    .slide { animation: slide 5.2s ease-in-out infinite; }
-    @keyframes slide {
-      0% { transform: translateX(-160px); opacity: 0; }
-      18% { opacity: 1; }
-      82% { opacity: 1; }
-      100% { transform: translateX(1000px); opacity: 0; }
-    }
-  </style>
-  <line x1="0" y1="11" x2="1000" y2="11" stroke="#0A0A0A" stroke-width="1.2" stroke-opacity="0.25"/>
-  <rect class="slide" x="0" y="9.5" width="160" height="3" fill="#FF4D1A"/>
-  <g stroke="#0A0A0A" stroke-width="1.8">
-    <line x1="20" y1="6" x2="20" y2="16"/>
-    <line x1="500" y1="6" x2="500" y2="16"/>
-    <line x1="980" y1="6" x2="980" y2="16"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 20" width="1000" height="20">
+  <line x1="60" y1="10" x2="486" y2="10" stroke="#111111" stroke-opacity="0.2" stroke-width="0.9"/>
+  <rect x="496.5" y="6.5" width="7" height="7" transform="rotate(45 500 10)" fill="none" stroke="#111111" stroke-opacity="0.48" stroke-width="1"/>
+  <line x1="514" y1="10" x2="940" y2="10" stroke="#111111" stroke-opacity="0.2" stroke-width="0.9"/>
 </svg>
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 242" width="1000" height="242">
+  <defs>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="242" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; letter-spacing: 2.4px; fill: #525252; }
+    .heading { font-family: "Segoe UI Light", "Helvetica Neue", "Segoe UI", Arial, sans-serif; font-size: 30px; font-weight: 300; letter-spacing: -0.6px; fill: #0D0D0D; }
+    .num { font-family: "Segoe UI Light", "Helvetica Neue", "Segoe UI", Arial, sans-serif; font-size: 46px; font-weight: 200; fill: #B3B1AA; letter-spacing: -2px; }
+    .date { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; fill: #595959; }
+    .org { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0D0D0D; letter-spacing: -0.3px; }
+    .role { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #262626; }
+    .desc { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #333333; }
+    .cred { font-family: "Courier New", Consolas, monospace; font-size: 10px; font-weight: 700; fill: #525252; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="242" fill="#F2F1EC"/>
+
+    <text x="44" y="40" class="eyebrow">04  /  VERIFIED CREDENTIALS</text>
+    <text x="956" y="40" class="eyebrow" text-anchor="end">INTERNSHIPS</text>
+    <text x="44" y="76" class="heading">Experience</text>
+    <line x1="44" y1="92" x2="956" y2="92" stroke="#111111" stroke-opacity="0.26" stroke-width="1"/>
+
+    <!-- 01 Ripan Technologies -->
+    <g transform="translate(44, 114)">
+      <text x="0" y="44" class="num">01</text>
+      <text x="64" y="14" class="date">APR – MAY 2025</text>
+      <text x="64" y="39" class="org">Ripan Technologies</text>
+      <text x="64" y="59" class="role">Full Stack Web Development Intern</text>
+      <text x="64" y="80" class="desc">Built full-stack features with React, JS &amp; REST APIs in code reviews.</text>
+      <text x="64" y="100" class="cred">ID: RW2504S068  ·  AICTE &amp; MSME VERIFIED</text>
+    </g>
+
+    <line x1="500" y1="112" x2="500" y2="218" stroke="#111111" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- 02 VaultofCodes -->
+    <g transform="translate(524, 114)">
+      <text x="0" y="44" class="num">02</text>
+      <text x="64" y="14" class="date">MAY – JUN 2025</text>
+      <text x="64" y="39" class="org">VaultofCodes.in</text>
+      <text x="64" y="59" class="role">Java Programming Intern</text>
+      <text x="64" y="80" class="desc">Engineered modular Java apps applying OOP &amp; DSA fundamentals.</text>
+      <text x="64" y="100" class="cred">AICTE: CORPORATE6511252d7c3271695622445</text>
+    </g>
+
+    <rect x="0.6" y="0.6" width="998.8" height="240.8" rx="8" fill="none" stroke="#111111" stroke-opacity="0.18" stroke-width="1"/>
+  </g>
+</svg>
+

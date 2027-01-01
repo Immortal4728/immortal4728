@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 498" width="1000" height="498">
+  <defs>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="498" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 600; letter-spacing: 2.4px; fill: #525252; }
+    .heading { font-family: "Segoe UI Light", "Helvetica Neue", "Segoe UI", Arial, sans-serif; font-size: 30px; font-weight: 300; letter-spacing: -0.6px; fill: #0D0D0D; }
+    .num { font-family: "Segoe UI Light", "Helvetica Neue", "Segoe UI", Arial, sans-serif; font-size: 44px; font-weight: 200; fill: #999999; letter-spacing: -1.5px; }
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0D0D0D; letter-spacing: -0.3px; }
+    .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.4px; fill: #595959; }
+    .desc { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.6px; font-weight: 400; fill: #1A1A1A; }
+    .stack { font-family: "Courier New", Consolas, monospace; font-size: 10.6px; font-weight: 700; letter-spacing: 0.5px; fill: #0D0D0D; }
+    .btn-dark { font-family: "Courier New", Consolas, monospace; font-size: 9.8px; font-weight: 800; letter-spacing: 0.8px; fill: #F2F1EC; }
+    .btn-light { font-family: "Courier New", Consolas, monospace; font-size: 9.8px; font-weight: 800; letter-spacing: 0.8px; fill: #0D0D0D; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="498" fill="#F2F1EC"/>
+
+    <text x="44" y="40" class="eyebrow">02  /  SELECTED MONOGRAPHS</text>
+    <text x="956" y="40" class="eyebrow" text-anchor="end">SYSTEMS 01–03</text>
+    <text x="44" y="76" class="heading">Featured Engineering Work</text>
+    <line x1="44" y1="92" x2="956" y2="92" stroke="#111111" stroke-opacity="0.26" stroke-width="1"/>
+
+    <!-- 01 ATLASKV -->
+    <g transform="translate(44, 114)">
+      <text x="0" y="42" class="num">01</text>
+      <text x="72" y="18" class="sub">DISTRIBUTED KEY-VALUE STORE  ·  ACTIVE</text>
+      <text x="72" y="44" class="title">AtlasKV</text>
+      <text x="72" y="66" class="desc">Fault-tolerant KV database built in Java 21 on the Raft consensus algorithm from first principles.</text>
+      <text x="72" y="84" class="desc">Linearizable ReadIndex reads, atomic CAS, distributed TTL leases, WAL durability, SSE streams, CLI &amp; SDKs.</text>
+      <text x="72" y="106" class="stack">JAVA 21  ·  RAFT  ·  gRPC  ·  SPRING BOOT  ·  NEXT.JS 16  ·  SDKs</text>
+
+      <!-- Bottom-right inline links -->
+      <a href="https://github.com/Immortal4728/AtlasKV" target="_blank">
+        <rect x="748" y="90" width="84" height="22" rx="3" fill="#0D0D0D"/>
+        <text x="790" y="105" class="btn-dark" text-anchor="middle">GITHUB ↗</text>
+      </a>
+      <a href="https://atlas-kv.vercel.app/" target="_blank">
+        <rect x="840" y="90" width="72" height="22" rx="3" fill="#E6E4DC" stroke="#0D0D0D" stroke-width="1"/>
+        <text x="876" y="105" class="btn-light" text-anchor="middle">LIVE ↗</text>
+      </a>
+    </g>
+
+    <line x1="44" y1="238" x2="956" y2="238" stroke="#111111" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- 02 HUSH -->
+    <g transform="translate(44, 256)">
+      <text x="0" y="42" class="num">02</text>
+      <text x="72" y="18" class="sub">ZERO-PERSISTENCE REAL-TIME ENGINE  ·  LIVE</text>
+      <text x="72" y="44" class="title">HUSH</text>
+      <text x="72" y="66" class="desc">Ephemeral anonymous communication platform running 100% in volatile JVM RAM with zero database storage.</text>
+      <text x="72" y="84" class="desc">Lock-free queue pairing, sub-millisecond matching, dual Modern / Retro CRT UI, LongAdder JVM observability.</text>
+      <text x="72" y="106" class="stack">JAVA 21  ·  SPRING BOOT 3.2  ·  WEBSOCKET  ·  REACT 18  ·  TS 5</text>
+
+      <!-- Bottom-right inline links -->
+      <a href="https://github.com/Immortal4728/Hush" target="_blank">
+        <rect x="748" y="90" width="84" height="22" rx="3" fill="#0D0D0D"/>
+        <text x="790" y="105" class="btn-dark" text-anchor="middle">GITHUB ↗</text>
+      </a>
+      <a href="https://hush-chatrooms.vercel.app/" target="_blank">
+        <rect x="840" y="90" width="72" height="22" rx="3" fill="#E6E4DC" stroke="#0D0D0D" stroke-width="1"/>
+        <text x="876" y="105" class="btn-light" text-anchor="middle">LIVE ↗</text>
+      </a>
+    </g>
+
+    <line x1="44" y1="380" x2="956" y2="380" stroke="#111111" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- 03 PROJECT IMMORTAL -->
+    <g transform="translate(44, 398)">
+      <text x="0" y="42" class="num">03</text>
+      <text x="72" y="18" class="sub">MULTI-ROLE FULL STACK PLATFORM  ·  LIVE</text>
+      <text x="72" y="44" class="title">Project Immortal</text>
+      <text x="72" y="66" class="desc">End-to-end project management platform for students, admins &amp; employees with SSR, RBAC &amp; approval flows.</text>
+      <text x="72" y="88" class="stack">NEXT.JS 16  ·  REACT 19  ·  TS  ·  POSTGRESQL  ·  JWT / RBAC</text>
+
+      <!-- Bottom-right inline links -->
+      <a href="https://github.com/Immortal4728/Project-Immortal" target="_blank">
+        <rect x="748" y="72" width="84" height="22" rx="3" fill="#0D0D0D"/>
+        <text x="790" y="87" class="btn-dark" text-anchor="middle">GITHUB ↗</text>
+      </a>
+      <a href="https://project-immortal.vercel.app/" target="_blank">
+        <rect x="840" y="72" width="72" height="22" rx="3" fill="#E6E4DC" stroke="#0D0D0D" stroke-width="1"/>
+        <text x="876" y="87" class="btn-light" text-anchor="middle">LIVE ↗</text>
+      </a>
+    </g>
+
+    <rect x="0.6" y="0.6" width="998.8" height="496.8" rx="8" fill="none" stroke="#111111" stroke-opacity="0.18" stroke-width="1"/>
+  </g>
+</svg>
