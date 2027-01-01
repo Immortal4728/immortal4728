@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 376" width="1000" height="376">
+  <defs>
+    <pattern id="orangeDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FF4D1A"/>
+    </pattern>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="376" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #FF4D1A; }
+    .hdr { font-family: "Segoe UI", Arial, sans-serif; font-size: 26px; font-weight: 900; letter-spacing: -0.8px; fill: #0A0A0A; }
+    .idx { font-family: "Courier New", Consolas, monospace; font-size: 13px; font-weight: 800; fill: #FFFFFF; }
+    .cat { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; font-weight: 900; letter-spacing: 0.2px; fill: #0A0A0A; }
+    .chip-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 0.5px; fill: #0A0A0A; }
+    .tag { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 800; fill: #FFFFFF; letter-spacing: 1px; }
+    .fnd-lbl { font-family: "Courier New", Consolas, monospace; font-size: 12.2px; font-weight: 800; letter-spacing: 0.6px; fill: #FF4D1A; }
+    .fnd-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #FFFFFF; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="376" fill="#FFFFFF"/>
+
+    <text x="28" y="34" class="sec">SPEC // 01</text>
+    <text x="972" y="34" class="sec" text-anchor="end">FULL STACK MATRIX</text>
+    <text x="28" y="64" class="hdr">TECHNICAL STACK</text>
+    <rect x="858" y="42" width="114" height="22" fill="url(#orangeDots)"/>
+    <line x1="28" y1="78" x2="972" y2="78" stroke="#0A0A0A" stroke-width="1.5"/>
+
+    <!-- 01 LANGUAGES -->
+    <g transform="translate(28, 94)">
+      <rect width="464" height="80" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="42" height="80" fill="#0A0A0A"/>
+      <text x="21" y="45" class="idx" text-anchor="middle">01</text>
+      <text x="56" y="29" class="cat">LANGUAGES</text>
+
+      <g transform="translate(56, 42)">
+        <rect x="0" y="0" width="74" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="37" y="16" class="chip-txt" text-anchor="middle">JAVA 21</text>
+
+        <rect x="82" y="0" width="94" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="129" y="16" class="chip-txt" text-anchor="middle">TYPESCRIPT</text>
+
+        <rect x="184" y="0" width="44" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="206" y="16" class="chip-txt" text-anchor="middle">JS</text>
+
+        <rect x="236" y="0" width="72" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="272" y="16" class="chip-txt" text-anchor="middle">PYTHON</text>
+
+        <rect x="316" y="0" width="52" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="342" y="16" class="chip-txt" text-anchor="middle">SQL</text>
+      </g>
+    </g>
+
+    <!-- 02 FRONTEND -->
+    <g transform="translate(508, 94)">
+      <rect width="464" height="80" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="42" height="80" fill="#FF4D1A"/>
+      <text x="21" y="45" class="idx" text-anchor="middle">02</text>
+      <text x="56" y="29" class="cat">FRONTEND</text>
+
+      <g transform="translate(56, 42)">
+        <rect x="0" y="0" width="64" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="32" y="16" class="chip-txt" text-anchor="middle">REACT</text>
+
+        <rect x="72" y="0" width="90" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="117" y="16" class="chip-txt" text-anchor="middle">NEXT.JS 16</text>
+
+        <rect x="170" y="0" width="84" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="212" y="16" class="chip-txt" text-anchor="middle">TAILWIND</text>
+
+        <rect x="262" y="0" width="62" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="293" y="16" class="chip-txt" text-anchor="middle">HTML5</text>
+
+        <rect x="332" y="0" width="54" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="359" y="16" class="chip-txt" text-anchor="middle">CSS3</text>
+      </g>
+    </g>
+
+    <!-- 03 BACKEND & DATABASES -->
+    <g transform="translate(28, 188)">
+      <rect width="464" height="80" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="42" height="80" fill="#FF4D1A"/>
+      <text x="21" y="45" class="idx" text-anchor="middle">03</text>
+      <text x="56" y="29" class="cat">BACKEND &amp; DATABASES</text>
+
+      <g transform="translate(56, 42)">
+        <rect x="0" y="0" width="102" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="51" y="16" class="chip-txt" text-anchor="middle">SPRING BOOT</text>
+
+        <rect x="108" y="0" width="48" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="132" y="16" class="chip-txt" text-anchor="middle">gRPC</text>
+
+        <rect x="162" y="0" width="88" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="206" y="16" class="chip-txt" text-anchor="middle">WEBSOCKET</text>
+
+        <rect x="256" y="0" width="80" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="296" y="16" class="chip-txt" text-anchor="middle">POSTGRES</text>
+
+        <rect x="342" y="0" width="54" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="369" y="16" class="chip-txt" text-anchor="middle">REDIS</text>
+      </g>
+    </g>
+
+    <!-- 04 CLOUD, DEVOPS & TOOLING -->
+    <g transform="translate(508, 188)">
+      <rect width="464" height="80" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="42" height="80" fill="#0A0A0A"/>
+      <text x="21" y="45" class="idx" text-anchor="middle">04</text>
+      <text x="56" y="29" class="cat">CLOUD, DEVOPS &amp; TOOLING</text>
+
+      <g transform="translate(56, 42)">
+        <rect x="0" y="0" width="42" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="21" y="16" class="chip-txt" text-anchor="middle">GIT</text>
+
+        <rect x="48" y="0" width="64" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="80" y="16" class="chip-txt" text-anchor="middle">GITHUB</text>
+
+        <rect x="118" y="0" width="56" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="146" y="16" class="chip-txt" text-anchor="middle">LINUX</text>
+
+        <rect x="180" y="0" width="68" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="214" y="16" class="chip-txt" text-anchor="middle">DOCKER</text>
+
+        <rect x="254" y="0" width="76" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="292" y="16" class="chip-txt" text-anchor="middle">POSTMAN</text>
+
+        <rect x="336" y="0" width="62" height="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+        <text x="367" y="16" class="chip-txt" text-anchor="middle">VERCEL</text>
+      </g>
+    </g>
+
+    <!-- Core Foundations full-width black bar (taller, brighter, high contrast) -->
+    <g transform="translate(28, 286)">
+      <rect width="944" height="68" fill="#0A0A0A"/>
+      <rect x="0" y="0" width="132" height="68" fill="#FF4D1A"/>
+      <text x="66" y="38" class="tag" text-anchor="middle">FOUNDATIONS</text>
+
+      <text x="152" y="28" class="fnd-lbl">DISTRIBUTED SYSTEMS:</text>
+      <text x="334" y="28" class="fnd-txt">Raft Consensus  ·  ReadIndex  ·  Atomic CAS  ·  WAL Durability  ·  TTL Leases</text>
+
+      <text x="152" y="50" class="fnd-lbl">CS &amp; ARCHITECTURE:</text>
+      <text x="334" y="50" class="fnd-txt">DSA  ·  OOP  ·  System Design  ·  REST APIs  ·  RBAC  ·  JWT  ·  SQL Indexing</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="374.5" rx="10" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
+  </g>
+</svg>

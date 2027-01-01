@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 548" width="1000" height="548">
+  <defs>
+    <pattern id="hazard" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="14" fill="#FF4D1A"/>
+    </pattern>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="548" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #FF4D1A; }
+    .hdr { font-family: "Segoe UI", Arial, sans-serif; font-size: 26px; font-weight: 900; letter-spacing: -0.8px; fill: #0A0A0A; }
+    .big-idx { font-family: "Segoe UI", Arial, sans-serif; font-size: 52px; font-weight: 900; letter-spacing: -2px; fill: #C0C3C9; }
+    .id { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px; fill: #FF4D1A; }
+    .name { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 900; fill: #0A0A0A; letter-spacing: -0.4px; }
+    .spec { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.6px; font-weight: 500; fill: #111111; }
+    .stack { font-family: "Courier New", Consolas, monospace; font-size: 11.2px; font-weight: 800; letter-spacing: 0.7px; fill: #FFFFFF; }
+    .pill { font-family: "Courier New", Consolas, monospace; font-size: 9.5px; font-weight: 800; fill: #FFFFFF; letter-spacing: 1px; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="548" fill="#FFFFFF"/>
+
+    <text x="28" y="34" class="sec">SPEC // 02</text>
+    <text x="972" y="34" class="sec" text-anchor="end">SYSTEM DOSSIERS 01–03</text>
+    <text x="28" y="64" class="hdr">FEATURED SYSTEMS</text>
+    <rect x="854" y="46" width="118" height="14" fill="url(#hazard)"/>
+    <line x1="28" y1="78" x2="972" y2="78" stroke="#0A0A0A" stroke-width="1.5"/>
+
+    <!-- 01 / ATLASKV -->
+    <g transform="translate(28, 94)">
+      <rect width="944" height="136" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.3"/>
+      <rect width="6" height="136" fill="#FF4D1A"/>
+      <text x="920" y="72" class="big-idx" text-anchor="end">01</text>
+
+      <rect x="20" y="14" width="60" height="17" fill="#FF4D1A"/>
+      <text x="50" y="26" class="pill" text-anchor="middle">ACTIVE</text>
+      <text x="90" y="26" class="id">SYS-001 · DISTRIBUTED DATABASE</text>
+
+      <text x="20" y="54" class="name">AtlasKV — Strongly Consistent Key-Value Store</text>
+      <text x="20" y="76" class="spec">• Built from first principles on Raft consensus: linearizable ReadIndex reads, atomic CAS, distributed TTL leases &amp; WAL durability.</text>
+      <text x="20" y="96" class="spec">• Includes point-in-time revision rollbacks, real-time SSE streams, CLI, Java/TS SDKs &amp; AtlasKV Studio console.</text>
+
+      <rect x="20" y="106" width="690" height="22" fill="#0A0A0A"/>
+      <text x="32" y="121" class="stack">JAVA 21   ·   RAFT CONSENSUS   ·   gRPC   ·   SPRING BOOT   ·   NEXT.JS 16   ·   SDKs</text>
+    </g>
+
+    <!-- 02 / HUSH -->
+    <g transform="translate(28, 244)">
+      <rect width="944" height="136" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.3"/>
+      <rect width="6" height="136" fill="#0A0A0A"/>
+      <text x="920" y="72" class="big-idx" text-anchor="end">02</text>
+
+      <rect x="20" y="14" width="50" height="17" fill="#0A0A0A"/>
+      <text x="45" y="26" class="pill" text-anchor="middle">LIVE</text>
+      <text x="80" y="26" class="id">SYS-002 · REAL-TIME ENGINE</text>
+
+      <text x="20" y="54" class="name">HUSH — Zero-Persistence Ephemeral Chat Engine</text>
+      <text x="20" y="76" class="spec">• 100% volatile JVM RAM storage with zero database connections; lock-free queue pairing for sub-millisecond matching.</text>
+      <text x="20" y="96" class="spec">• Dual-engine hot-swappable UI (Modern + Retro CRT Terminal) with lock-free LongAdder JVM observability metrics.</text>
+
+      <rect x="20" y="106" width="636" height="22" fill="#0A0A0A"/>
+      <text x="32" y="121" class="stack">JAVA 21   ·   SPRING BOOT 3.2   ·   WEBSOCKET   ·   REACT 18   ·   TYPESCRIPT</text>
+    </g>
+
+    <!-- 03 / PROJECT IMMORTAL -->
+    <g transform="translate(28, 394)">
+      <rect width="944" height="136" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.3"/>
+      <rect width="6" height="136" fill="#FF4D1A"/>
+      <text x="920" y="72" class="big-idx" text-anchor="end">03</text>
+
+      <rect x="20" y="14" width="50" height="17" fill="#0A0A0A"/>
+      <text x="45" y="26" class="pill" text-anchor="middle">LIVE</text>
+      <text x="80" y="26" class="id">SYS-003 · FULL STACK PLATFORM</text>
+
+      <text x="20" y="54" class="name">Project Immortal — Workflow &amp; Admin Platform</text>
+      <text x="20" y="76" class="spec">• Multi-role platform (Students, Admins, Employees) with project submission intake, review queues &amp; approval flows.</text>
+      <text x="20" y="96" class="spec">• App Router SSR, Framer Motion, Recharts analytics, 3D WebGL (Three.js), RBAC, bcrypt hashing &amp; JWT auth.</text>
+
+      <rect x="20" y="106" width="690" height="22" fill="#0A0A0A"/>
+      <text x="32" y="121" class="stack">NEXT.JS 16   ·   REACT 19   ·   TYPESCRIPT   ·   POSTGRESQL   ·   FIREBASE   ·   RBAC</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="546.5" rx="10" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
+  </g>
+</svg>

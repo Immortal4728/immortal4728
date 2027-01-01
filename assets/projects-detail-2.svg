@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+  <defs>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="320" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #FF4D1A; }
+    .hdr { font-family: "Segoe UI", Arial, sans-serif; font-size: 24px; font-weight: 900; letter-spacing: -0.6px; fill: #0A0A0A; }
+    .id { font-family: "Courier New", Consolas, monospace; font-size: 10px; font-weight: 800; letter-spacing: 1px; fill: #FF4D1A; }
+    .name { font-family: "Segoe UI", Arial, sans-serif; font-size: 16.5px; font-weight: 900; fill: #0A0A0A; }
+    .spec { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.2px; fill: #18181B; }
+    .stack { font-family: "Courier New", Consolas, monospace; font-size: 9.5px; font-weight: 800; fill: #FFFFFF; }
+    .pill { font-family: "Courier New", Consolas, monospace; font-size: 9px; font-weight: 800; fill: #FFFFFF; letter-spacing: 1px; }
+  </style>
+
+  <g clip-path="url(#outer)">
+    <rect width="1000" height="320" fill="#FFFFFF"/>
+
+    <text x="28" y="34" class="sec">SPEC // 03</text>
+    <text x="972" y="34" class="sec" text-anchor="end">APPLICATIONS 04–06</text>
+    <text x="28" y="62" class="hdr">ADDITIONAL DEPLOYMENTS</text>
+    <line x1="28" y1="76" x2="972" y2="76" stroke="#0A0A0A" stroke-width="1.5"/>
+
+    <!-- 04 ANIME ON -->
+    <g transform="translate(28, 92)">
+      <rect width="302" height="202" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="302" height="5" fill="#0A0A0A"/>
+      <rect x="242" y="16" width="46" height="16" fill="#0A0A0A"/>
+      <text x="265" y="27" class="pill" text-anchor="middle">LIVE</text>
+      <text x="16" y="28" class="id">SYS-004</text>
+      <text x="16" y="54" class="name">Anime On</text>
+      <text x="16" y="76" class="spec">Minimalist personal media vault</text>
+      <text x="16" y="93" class="spec">for anime, movies, books &amp; games.</text>
+      <text x="16" y="116" class="spec">• Instant real-time title search</text>
+      <text x="16" y="133" class="spec">• UID-isolated Firestore vault</text>
+      <text x="16" y="150" class="spec">• Mobile-first 2–6 col grid</text>
+      <rect x="16" y="168" width="270" height="20" fill="#0A0A0A"/>
+      <text x="151" y="181" class="stack" text-anchor="middle">REACT · TS · SUPABASE · FIREBASE</text>
+    </g>
+
+    <!-- 05 JNTUK LIBRARY -->
+    <g transform="translate(349, 92)">
+      <rect width="302" height="202" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="302" height="5" fill="#FF4D1A"/>
+      <rect x="242" y="16" width="46" height="16" fill="#0A0A0A"/>
+      <text x="265" y="27" class="pill" text-anchor="middle">LIVE</text>
+      <text x="16" y="28" class="id">SYS-005</text>
+      <text x="16" y="54" class="name">JNTUK Library</text>
+      <text x="16" y="76" class="spec">Centralized academic hub for</text>
+      <text x="16" y="93" class="spec">engineering study materials.</text>
+      <text x="16" y="116" class="spec">• Multi-department categorization</text>
+      <text x="16" y="133" class="spec">• Client-side GPA computation</text>
+      <text x="16" y="150" class="spec">• Clean, sanitized resource access</text>
+      <rect x="16" y="168" width="270" height="20" fill="#0A0A0A"/>
+      <text x="151" y="181" class="stack" text-anchor="middle">REACT · JAVASCRIPT · HTML5 · CSS3</text>
+    </g>
+
+    <!-- 06 RISHI PORTFOLIO -->
+    <g transform="translate(670, 92)">
+      <rect width="302" height="202" fill="#E4E5E7" stroke="#0A0A0A" stroke-width="1.2"/>
+      <rect width="302" height="5" fill="#0A0A0A"/>
+      <rect x="242" y="16" width="46" height="16" fill="#FF4D1A"/>
+      <text x="265" y="27" class="pill" text-anchor="middle">LIVE</text>
+      <text x="16" y="28" class="id">SYS-006</text>
+      <text x="16" y="54" class="name">Rishi Portfolio</text>
+      <text x="16" y="76" class="spec">Interactive minimalist showcase</text>
+      <text x="16" y="93" class="spec">with precision motion craft.</text>
+      <text x="16" y="116" class="spec">• Custom cursor &amp; smooth scroll</text>
+      <text x="16" y="133" class="spec">• Scroll-driven GSAP choreography</text>
+      <text x="16" y="150" class="spec">• Responsive showcase layout</text>
+      <rect x="16" y="168" width="270" height="20" fill="#0A0A0A"/>
+      <text x="151" y="181" class="stack" text-anchor="middle">NEXT.JS · TS · GSAP · FRAMER</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="10" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
+  </g>
+</svg>
+

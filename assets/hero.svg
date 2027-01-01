@@ -1,125 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="60%" stop-color="#0D0F16"/>
-      <stop offset="100%" stop-color="#11131F"/>
-    </linearGradient>
-
-    <radialGradient id="glowIndigo" cx="78%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glowSky" cx="18%" cy="95%" r="44%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#27272A" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.7"/>
-      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#FFFFFF" fill-opacity="0.08"/>
+    <pattern id="orangeDots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#FF4D1A"/>
     </pattern>
-
-    <clipPath id="clip">
-      <rect x="0" y="0" width="1000" height="248" rx="14"/>
+    <pattern id="blackDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.6" fill="#0A0A0A"/>
+    </pattern>
+    <pattern id="hazard" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="16" fill="#FF4D1A"/>
+    </pattern>
+    <clipPath id="outer">
+      <rect x="0" y="0" width="1000" height="500" rx="10"/>
     </clipPath>
   </defs>
 
   <style>
-    .name {
-      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-      font-weight: 800;
-      font-size: 50px;
-      letter-spacing: -1.2px;
-      fill: #FAFAFA;
-    }
-    .subtitle {
-      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 500;
-      font-size: 18px;
-      letter-spacing: -0.2px;
-      fill: #A1A1AA;
-    }
-    .meta {
-      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 500;
-      font-size: 12.5px;
-      fill: #71717A;
-    }
-    .pill-text {
-      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 600;
-      font-size: 11.5px;
-      letter-spacing: 0.2px;
-      fill: #C7D2FE;
-    }
-    .code-tag {
-      font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
-      font-size: 11.5px;
-      fill: #94A3B8;
-    }
-    .dot-pulse { animation: pulse 2.2s ease-in-out infinite; }
-    .line-scan { animation: scan 5.5s ease-in-out infinite; }
-    .node-pulse { animation: nodeGlow 3.6s ease-in-out infinite; }
-    .node-pulse-2 { animation: nodeGlow 3.6s ease-in-out infinite 1.2s; }
-    .node-pulse-3 { animation: nodeGlow 3.6s ease-in-out infinite 2.4s; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes scan {
-      0% { transform: translateX(-260px); opacity: 0; }
-      18% { opacity: 1; }
-      82% { opacity: 1; }
-      100% { transform: translateX(1000px); opacity: 0; }
-    }
-    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .micro { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: 0.9px; fill: #0A0A0A; }
+    .meta { font-family: "Courier New", Consolas, monospace; font-weight: 700; fill: #27272A; letter-spacing: 0.5px; }
+    .title-display { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-weight: 900; fill: #0A0A0A; }
+    .title-sub { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-weight: 600; fill: #0A0A0A; }
+    .band-label { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-weight: 800; fill: #0A0A0A; }
+    .side-txt { font-family: "Courier New", Consolas, monospace; font-weight: 800; letter-spacing: 1.2px; fill: #0A0A0A; }
+    .blink { animation: blink 1.8s ease-in-out infinite; }
+    .glyph-pulse { animation: gPulse 3.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 50%, 100% { opacity: 1; } 60%, 88% { opacity: 0.25; } }
+    @keyframes gPulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
   </style>
 
-  <g clip-path="url(#clip)">
-    <!-- Background -->
-    <rect width="1000" height="248" fill="url(#bg)"/>
-    <rect width="1000" height="248" fill="url(#dots)"/>
-    <rect width="1000" height="248" fill="url(#glowIndigo)"/>
-    <rect width="1000" height="248" fill="url(#glowSky)"/>
+  <g clip-path="url(#outer)">
+    <!-- Crisp white industrial canvas -->
+    <rect width="1000" height="500" fill="#FFFFFF"/>
 
-    <!-- Subtle top highlight line -->
-    <rect x="0" y="0" width="1000" height="1.5" fill="url(#topHairline)"/>
+    <!-- Top-left visual label -->
+    <text x="28" y="34" class="micro" font-size="9.5">A</text>
+    <text x="28" y="45" class="micro" font-size="9.5">SYSTEMS</text>
+    <text x="28" y="56" class="micro" font-size="9.5">PROFILE</text>
 
-    <!-- Left Content -->
-    <g transform="translate(52, 0)">
-      <!-- Availability pill -->
-      <rect x="0" y="42" width="186" height="26" rx="13" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-      <circle class="dot-pulse" cx="15" cy="55" r="3.5" fill="#22C55E"/>
-      <text x="27" y="59" class="pill-text">Open to opportunities</text>
+    <text x="104" y="45" class="micro" font-size="9.5">GRID &amp;</text>
+    <text x="104" y="56" class="micro" font-size="9.5">SPECS</text>
 
-      <!-- Main Wordmark -->
-      <text x="0" y="128" class="name">Rishi Chowdary</text>
+    <!-- Geometric sensor icon -->
+    <g transform="translate(28, 84)">
+      <rect width="46" height="46" fill="#0A0A0A"/>
+      <circle cx="23" cy="23" r="18" fill="#FFFFFF"/>
+      <circle class="blink" cx="23" cy="23" r="3.5" fill="#FF4D1A"/>
+    </g>
+    <text x="28" y="146" class="meta" font-size="8.5">SDE-1 · Java Developer</text>
+    <text x="28" y="158" class="meta" font-size="8.5">Backend &amp; Distributed</text>
 
-      <!-- Role subtitle -->
-      <text x="0" y="160" class="subtitle">Software Engineer · Java Backend &amp; Full Stack Developer</text>
-
-      <!-- Clean metadata row -->
-      <text x="0" y="196" class="meta">Andhra Pradesh, India   ·   B.Tech CSE   ·   Building distributed systems &amp; modern web apps</text>
+    <!-- Orange dot matrix grid (top left-center) -->
+    <rect x="190" y="24" width="126" height="126" fill="url(#orangeDots)"/>
+    <g transform="translate(302, 86)" stroke="#0A0A0A" stroke-width="3.2">
+      <line x1="0" y1="0" x2="18" y2="18"/>
+      <line x1="18" y1="0" x2="0" y2="18"/>
     </g>
 
-    <!-- Bottom animated hairline shimmer -->
-    <rect x="0" y="246" width="1000" height="2" fill="#18181B"/>
-    <rect class="line-scan" x="0" y="246" width="260" height="2" fill="url(#shimmer)"/>
+    <!-- Top center metadata block -->
+    <text x="412" y="34" class="meta" font-size="9">Verified. Active. Production-ready.</text>
+    <text x="412" y="62" class="meta" font-size="9">YEAR: 2027</text>
+    <text x="412" y="75" class="meta" font-size="9">HANDLE: @Immortal4728</text>
+    <text x="412" y="88" class="meta" font-size="9">ROLE: SDE-1 · JAVA DEVELOPER</text>
 
-    <!-- Hairline border -->
-    <rect x="0.5" y="0.5" width="999" height="247" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
+    <!-- Orange micro square -->
+    <rect x="650" y="68" width="14" height="14" fill="#FF4D1A"/>
+
+    <!-- Top-right manifesto + diagonal hazard bar -->
+    <text x="742" y="40" class="micro" font-size="11.5">CLEAN ARCHITECTURE.</text>
+    <text x="742" y="54" class="micro" font-size="11.5">BUILT TO SCALE.</text>
+    <rect x="854" y="72" width="118" height="18" fill="url(#hazard)"/>
+
+    <!-- Main Hero Typography (clean font sizing, ZERO clipping!) -->
+    <text x="412" y="140" class="title-sub" font-size="25" letter-spacing="-0.4">@Immortal4728</text>
+    <text x="410" y="196" class="title-display" font-size="52" letter-spacing="-1.6">RISHI CHOWDARY</text>
+
+    <!-- Small orange square accent -->
+    <rect x="28" y="196" width="14" height="14" fill="#FF4D1A"/>
+
+    <!-- CENTER HARDWARE BAND -->
+    <g transform="translate(28, 224)">
+      <rect width="944" height="154" fill="#E4E5E7"/>
+      <text x="64" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="185" font-weight="900" fill="#D2D4D8" letter-spacing="-8">47</text>
+      <text x="740" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="185" font-weight="900" fill="#D2D4D8" letter-spacing="-8">28</text>
+
+      <!-- Left vertical safety-orange spine (clean non-overlapping labels) -->
+      <rect x="0" y="0" width="52" height="154" fill="#FF4D1A"/>
+      <text transform="translate(30, 140) rotate(-90)" class="side-txt" font-size="10">SDE-1 · JAVA</text>
+      <text transform="translate(30, 44) rotate(-90)" class="side-txt" font-size="9">AP-IN</text>
+
+      <!-- Barcode -->
+      <g transform="translate(80, 14)" fill="#0A0A0A">
+        <rect x="0" y="0" width="3" height="28"/>
+        <rect x="5" y="0" width="1" height="28"/>
+        <rect x="8" y="0" width="4" height="28"/>
+        <rect x="14" y="0" width="2" height="28"/>
+        <rect x="19" y="0" width="1" height="28"/>
+        <rect x="23" y="0" width="3" height="28"/>
+        <rect x="29" y="0" width="2" height="28"/>
+        <rect x="33" y="0" width="4" height="28"/>
+        <rect x="40" y="0" width="1" height="28"/>
+        <rect x="44" y="0" width="3" height="28"/>
+        <rect x="50" y="0" width="2" height="28"/>
+        <rect x="54" y="0" width="1" height="28"/>
+        <rect x="58" y="0" width="4" height="28"/>
+        <rect x="65" y="0" width="2" height="28"/>
+        <rect x="70" y="0" width="3" height="28"/>
+        <rect x="76" y="0" width="1" height="28"/>
+        <rect x="80" y="0" width="2" height="28"/>
+        <rect x="85" y="0" width="4" height="28"/>
+        <rect x="92" y="0" width="1" height="28"/>
+        <rect x="96" y="0" width="3" height="28"/>
+      </g>
+
+      <!-- Oversized geometric orange X-X-X emblem -->
+      <g class="glyph-pulse" transform="translate(274, 42)" fill="#FF4D1A">
+        <polygon points="0,0 24,0 50,26 50,40 36,40 0,4"/>
+        <polygon points="0,72 24,72 50,46 50,32 36,32 0,68"/>
+        <polygon points="104,0 80,0 54,26 54,40 68,40 104,4"/>
+        <polygon points="104,72 80,72 54,46 54,32 68,32 104,68"/>
+        <polygon points="52,27 61,36 52,45 43,36"/>
+        <g transform="translate(136, 0)">
+          <polygon points="0,0 24,0 50,26 50,40 36,40 0,4"/>
+          <polygon points="0,72 24,72 50,46 50,32 36,32 0,68"/>
+          <polygon points="104,0 80,0 54,26 54,40 68,40 104,4"/>
+          <polygon points="104,72 80,72 54,46 54,32 68,32 104,68"/>
+          <polygon points="52,27 61,36 52,45 43,36"/>
+        </g>
+        <g transform="translate(272, 0)">
+          <polygon points="0,0 24,0 50,26 50,40 36,40 0,4"/>
+          <polygon points="0,72 24,72 50,46 50,32 36,32 0,68"/>
+          <polygon points="104,0 80,0 54,26 54,40 68,40 104,4"/>
+          <polygon points="104,72 80,72 54,46 54,32 68,32 104,68"/>
+          <polygon points="52,27 61,36 52,45 43,36"/>
+        </g>
+      </g>
+
+      <!-- Top-right grey icon badge -->
+      <rect x="880" y="14" width="44" height="44" fill="#A1A1AA"/>
+      <circle cx="902" cy="36" r="17" fill="#E4E5E7"/>
+      <circle cx="894" cy="40" r="2.2" fill="#0A0A0A"/>
+      <circle cx="902" cy="35" r="2.2" fill="#0A0A0A"/>
+      <circle cx="910" cy="30" r="2.2" fill="#0A0A0A"/>
+
+      <!-- Bottom labels on steel plate -->
+      <circle class="blink" cx="84" cy="134" r="4" fill="#FF4D1A"/>
+      <text x="96" y="139" class="band-label" font-size="19">Systems Online</text>
+      <text x="924" y="139" class="meta" font-size="11" text-anchor="end">ACCOUNT: IMMORTAL4728</text>
+    </g>
+
+    <!-- BOTTOM SPEC ROW (clean spacing, ZERO overlap!) -->
+    <text x="28" y="422" class="title-display" font-size="28" letter-spacing="-0.8">SDE-1 · JAVA DEVELOPER</text>
+
+    <rect x="748" y="400" width="12" height="12" fill="#FF4D1A"/>
+    <rect x="844" y="396" width="128" height="42" fill="url(#orangeDots)"/>
+
+    <!-- Bottom-left dot array + hazard stripe -->
+    <rect x="28" y="446" width="112" height="22" fill="url(#blackDots)"/>
+    <rect x="28" y="476" width="160" height="12" fill="url(#hazard)"/>
+
+    <!-- Identity details -->
+    <text x="224" y="458" class="micro" font-size="10.5">NAME: RISHI CHOWDARY</text>
+    <text x="224" y="474" class="micro" font-size="10.5">ACCOUNT: IMMORTAL4728</text>
+
+    <!-- Giant Index Metric: 014 -->
+    <text x="488" y="456" class="title-display" font-size="52" letter-spacing="-2">014</text>
+    <text x="488" y="479" class="title-sub" font-size="17" letter-spacing="-0.2">Public repositories</text>
+
+    <!-- Right-side compact details -->
+    <text x="724" y="456" class="meta" font-size="9">B.Tech CSE · STNVREC</text>
+    <text x="724" y="469" class="meta" font-size="9">Andhra Pradesh, India</text>
+    <text x="724" y="482" class="meta" font-size="9">AtlasKV · HUSH · Immortal</text>
+
+    <!-- Bottom right X mark -->
+    <g transform="translate(954, 466)" stroke="#0A0A0A" stroke-width="3">
+      <line x1="0" y1="0" x2="14" y2="14"/>
+      <line x1="14" y1="0" x2="0" y2="14"/>
+    </g>
+
+    <!-- Outer black frame -->
+    <rect x="0.75" y="0.75" width="998.5" height="498.5" rx="10" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
   </g>
 </svg>
-
